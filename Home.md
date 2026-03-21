@@ -23,6 +23,16 @@ Welcome to the amll-ttml-tool wiki!
 如果需要标记歌词行的属性（是否为背景人声或对唱人声），可以右键歌词行，选择 切换所选歌词行为背景人声/切换所选歌词行为对唱人声 或者 使用编辑菜单来切换。
 如果需要批量操作歌词，可以点击歌词行左侧的选择框来选中歌词行，然后使用编辑菜单的操作批量处理歌词哦！
 
+### 填写元数据
+
+依次打开 <kbd>编辑</kbd> <kbd>编辑歌词元数据</kbd>，弹出以下界面：
+
+![元数据编辑界面](https://github.com/amll-dev/amll-ttml-db/raw/refs/heads/main/instructions/img/image-20250702193615365.png)
+
+预设的元数据的获取、添加参考[本篇文章](https://github.com/amll-dev/amll-ttml-tool/wiki/歌词元数据)。而对于不在预设中的元数据，可以通过在 <kbd>添加新键值</kbd> 菜单中输入「自定义键名」进行添加：
+
+![元数据添加界面](https://github.com/amll-dev/amll-ttml-db/raw/refs/heads/main/instructions/img/image-20250702194644943.png)
+
 ## 歌词打轴
 
 点击上方的 `打轴模式` 按钮即可进入打轴模式！
